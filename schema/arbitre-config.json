@@ -4903,9 +4903,9 @@
           "type": "array"
         },
         "providers": {
-          "description": "The hosted-runner providers whose labels runs-on accepts without them being listed in labels: blacksmith, depot, namespace, runson, ubicloud, warpbuild. Names are not case sensitive. Unset (or null) accepts all of them, an empty list none. It has no effect with strict-labels.",
+          "description": "The hosted-runner providers whose labels runs-on accepts without them being listed in labels: blacksmith, depot, namespace, runson, ubicloud, warpbuild, zipline. Names are not case sensitive. Unset (or null) accepts all of them, an empty list none. It has no effect with strict-labels.",
           "items": {
-            "pattern": "^([bB][lL][aA][cC][kK][sS][mM][iI][tT][hH]|[dD][eE][pP][oO][tT]|[nN][aA][mM][eE][sS][pP][aA][cC][eE]|[rR][uU][nN][sS][oO][nN]|[uU][bB][iI][cC][lL][oO][uU][dD]|[wW][aA][rR][pP][bB][uU][iI][lL][dD])$",
+            "pattern": "^([bB][lL][aA][cC][kK][sS][mM][iI][tT][hH]|[dD][eE][pP][oO][tT]|[nN][aA][mM][eE][sS][pP][aA][cC][eE]|[rR][uU][nN][sS][oO][nN]|[uU][bB][iI][cC][lL][oO][uU][dD]|[wW][aA][rR][pP][bB][uU][iI][lL][dD]|[zZ][iI][pP][lL][iI][nN][eE])$",
             "type": "string"
           },
           "type": [

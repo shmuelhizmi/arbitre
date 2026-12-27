@@ -275,6 +275,7 @@ A service that is not in the table goes in `labels`. `providers` has no effect w
 | `runson` | `runs-on=...`, `runs-on/...`, `runner=...`, `family=...`, `image=...` and the other label keys of RunsOn |
 | `ubicloud` | `ubicloud`, `ubicloud-arm`, `ubicloud-standard-*`, `ubicloud-premium-*` |
 | `warpbuild` | `warp-*` |
+| `zipline` | `zipline`, `zipline-*` |
 
 ### Variables and secrets
 

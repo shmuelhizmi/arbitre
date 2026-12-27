@@ -16,6 +16,10 @@ jobs:
     runs-on: warp-ubuntu-latest-x64-4x
     steps:
       - run: echo ...
+  zipline:
+    runs-on: zipline-4vcpu-ubuntu-2604
+    steps:
+      - run: echo ...
   namespace:
     runs-on: namespace-profile-big-apple
     steps:

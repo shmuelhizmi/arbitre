@@ -296,7 +296,8 @@ pub const GENERATED_FILES_SKIP_POLICY: &str = "skip-policy";
 pub const GENERATED_FILES_SKIP: &str = "skip";
 
 /// The names of the hosted-runner providers whose labels the runner-label rule knows (`runnerProviderNames`).
-pub const RUNNER_PROVIDER_NAMES: &[&str] = &["blacksmith", "depot", "namespace", "runson", "ubicloud", "warpbuild"];
+pub const RUNNER_PROVIDER_NAMES: &[&str] =
+    &["blacksmith", "depot", "namespace", "runson", "ubicloud", "warpbuild", "zipline"];
 
 /// The configuration of arbitre (`Config`), read from `.github/arbitre.yaml` usually.
 #[derive(Debug, Clone, Default)]

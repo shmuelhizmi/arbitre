@@ -137,6 +137,12 @@ pub(crate) static RUNNER_PROVIDERS: &[RunnerProvider] = &[
         exact: &[],
         prefixes: &["warp-"],
     },
+    RunnerProvider {
+        name: "zipline",
+        docs: "https://zipline.fast/docs/sizes",
+        exact: &["zipline"],
+        prefixes: &["zipline-"],
+    },
 ];
 
 /// `runnerLabelRetirements`, in the order of v2.

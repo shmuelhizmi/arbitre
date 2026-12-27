@@ -361,7 +361,7 @@ pub const CASES: &[(&str, &str)] = &[
     ),
     (
         "self-hosted-runner: {providers: [nope]}\n",
-        "could not parse config file {path}: unknown provider \"nope\" in \"self-hosted-runner.providers\". available providers are \"blacksmith\", \"depot\", \"namespace\", \"runson\", \"ubicloud\", \"warpbuild\"",
+        "could not parse config file {path}: unknown provider \"nope\" in \"self-hosted-runner.providers\". available providers are \"blacksmith\", \"depot\", \"namespace\", \"runson\", \"ubicloud\", \"warpbuild\", \"zipline\"",
     ),
     ("self-hosted-runner: {providers: [Depot]}\n", ""),
     (

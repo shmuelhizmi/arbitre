@@ -96,6 +96,9 @@ fn runner_provider_labels() {
         "warp-ubuntu-2404-arm64-8x",
         "warp-macos-26-arm64-6x",
         "warp-windows-2025-vs2026-x64-32x",
+        "zipline",
+        "zipline-8vcpu",
+        "zipline-4vcpu-ubuntu-2604",
         "namespace-profile-big-apple",
         "nscloud-ubuntu-22.04-amd64-8x16-with-cache",
         "namespace-features:container.privileged=true",
@@ -119,6 +122,7 @@ fn runner_provider_labels() {
         "depot-gpu",
         "warp",
         "warp-",
+        "zipline-",
         "ubicloud-gpu",
         "ubicloud-premium-",
         "ubicloud-premium",
@@ -156,7 +160,7 @@ fn runner_providers_option() {
     assert_eq!(
         err,
         "unknown provider \"blacksmth\" in \"self-hosted-runner.providers\". available providers are \"blacksmith\", \
-         \"depot\", \"namespace\", \"runson\", \"ubicloud\", \"warpbuild\""
+         \"depot\", \"namespace\", \"runson\", \"ubicloud\", \"warpbuild\", \"zipline\""
     );
 }
 

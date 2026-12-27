@@ -2635,6 +2635,7 @@ arbitre models the matrix as GitHub documents it. The base is the cross product 
 - RunsOn: `runs-on=...`, `runner=...`, `family=...`, `image=...`, `cpu=...`, `ram=...`, `spot=...`, `extras=...`, `pool=...`, `volume=...`, `retry=...`, `ami=...`, `sticky=...`
 - Ubicloud: `ubicloud`, `ubicloud-arm`, `ubicloud-standard-*`, `ubicloud-premium-*`
 - WarpBuild: `warp-*`
+- Zipline: `zipline`, `zipline-*`
 
 The prefixes are the ones that the documentation of each service names, and a label needs something after the prefix. These labels do not take part in the check of conflicting labels, since the label of a service says nothing about the operating system. BuildJet is not in the list, because the service was shut down. Set the labels of other services, or of a provider that you want to be reported, in `self-hosted-runner.labels`. `self-hosted-runner.providers` names the providers that are accepted (all of them when it is not set, none for `[]`), and `self-hosted-runner.strict-labels` accepts only the labels in `labels`. The keys are described in the [runners part of the configuration reference](./config.md#runners).
 
